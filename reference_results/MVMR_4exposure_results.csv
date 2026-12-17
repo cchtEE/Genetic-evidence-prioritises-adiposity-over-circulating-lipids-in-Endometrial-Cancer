@@ -1,0 +1,21 @@
+"method","exposure","nsnp","OR","lo","hi","P"
+"MVMR-IVW (TwoSampleMR)","BMI",38,1.793,1.484,2.166,1.42e-09
+"MVMR-IVW (TwoSampleMR)","HDL_C",47,1.056,0.932,1.197,0.395
+"MVMR-IVW (TwoSampleMR)","LDL_C",25,0.827,0.683,1.001,0.0515
+"MVMR-IVW (TwoSampleMR)","Total_TG",35,1.075,0.937,1.232,0.301
+"MVMR-IVW (MendelianRandomization)","BMI",115,1.793,1.484,2.166,1.42e-09
+"MVMR-IVW (MendelianRandomization)","HDL_C",115,1.056,0.932,1.197,0.395
+"MVMR-IVW (MendelianRandomization)","LDL_C",115,0.827,0.683,1.001,0.0515
+"MVMR-IVW (MendelianRandomization)","Total_TG",115,1.075,0.937,1.232,0.301
+"MVMR-Egger","BMI",115,1.507,1.151,1.973,0.00284
+"MVMR-Egger","HDL_C",115,1.033,0.91,1.172,0.615
+"MVMR-Egger","LDL_C",115,0.846,0.699,1.024,0.0868
+"MVMR-Egger","Total_TG",115,1.053,0.918,1.208,0.464
+"MVMR-median","BMI",115,1.616,1.288,2.027,3.32e-05
+"MVMR-median","HDL_C",115,1.051,0.917,1.205,0.475
+"MVMR-median","LDL_C",115,0.849,0.666,1.081,0.183
+"MVMR-median","Total_TG",115,1.027,0.868,1.216,0.753
+"MVMR-Lasso","BMI",115,1.762,1.509,2.057,7.37e-13
+"MVMR-Lasso","HDL_C",115,1.078,0.976,1.19,0.137
+"MVMR-Lasso","LDL_C",115,0.83,0.708,0.973,0.0213
+"MVMR-Lasso","Total_TG",115,1.1,0.988,1.225,0.0825

@@ -1,0 +1,65 @@
+analysis,exposure,removed,n_removed,method,OR,lo,hi,P
+univariable,HDL_C,none,0,Inverse variance weighted,1.023,0.944,1.109,0.58
+univariable,HDL_C,none,0,Weighted median,1.011,0.902,1.133,0.854
+univariable,HDL_C,12q24,1,Inverse variance weighted,1.013,0.939,1.093,0.736
+univariable,HDL_C,12q24,1,Weighted median,1.011,0.901,1.134,0.856
+univariable,HDL_C,APOE,2,Inverse variance weighted,1.022,0.942,1.108,0.605
+univariable,HDL_C,APOE,2,Weighted median,1.011,0.901,1.134,0.854
+univariable,HDL_C,12q24+APOE,3,Inverse variance weighted,1.012,0.937,1.092,0.766
+univariable,HDL_C,12q24+APOE,3,Weighted median,1.011,0.901,1.134,0.856
+univariable,Total_TG,none,0,Inverse variance weighted,0.989,0.909,1.077,0.804
+univariable,Total_TG,none,0,Weighted median,0.901,0.811,1.002,0.0539
+univariable,Total_TG,12q24,0,Inverse variance weighted,0.989,0.909,1.077,0.804
+univariable,Total_TG,12q24,0,Weighted median,0.901,0.81,1.003,0.0558
+univariable,Total_TG,APOE,1,Inverse variance weighted,0.993,0.912,1.081,0.871
+univariable,Total_TG,APOE,1,Weighted median,0.902,0.811,1.003,0.056
+univariable,Total_TG,12q24+APOE,1,Inverse variance weighted,0.993,0.912,1.081,0.871
+univariable,Total_TG,12q24+APOE,1,Weighted median,0.902,0.811,1.003,0.0563
+univariable,BMI,none,0,Inverse variance weighted,1.662,1.442,1.915,2.23e-12
+univariable,BMI,none,0,Weighted median,1.561,1.286,1.895,6.87e-06
+univariable,BMI,12q24,0,Inverse variance weighted,1.662,1.442,1.915,2.23e-12
+univariable,BMI,12q24,0,Weighted median,1.561,1.281,1.901,9.73e-06
+univariable,BMI,APOE,0,Inverse variance weighted,1.662,1.442,1.915,2.23e-12
+univariable,BMI,APOE,0,Weighted median,1.561,1.28,1.902,1.05e-05
+univariable,BMI,12q24+APOE,0,Inverse variance weighted,1.662,1.442,1.915,2.23e-12
+univariable,BMI,12q24+APOE,0,Weighted median,1.561,1.282,1.9,9.35e-06
+univariable,ApoB,none,0,Inverse variance weighted,0.927,0.845,1.017,0.109
+univariable,ApoB,none,0,Weighted median,0.892,0.798,0.996,0.0426
+univariable,ApoB,12q24,1,Inverse variance weighted,0.915,0.842,0.995,0.0371
+univariable,ApoB,12q24,1,Weighted median,0.891,0.797,0.997,0.0442
+univariable,ApoB,APOE,7,Inverse variance weighted,0.944,0.839,1.061,0.332
+univariable,ApoB,APOE,7,Weighted median,0.833,0.717,0.967,0.0163
+univariable,ApoB,12q24+APOE,8,Inverse variance weighted,0.925,0.833,1.028,0.149
+univariable,ApoB,12q24+APOE,8,Weighted median,0.833,0.716,0.968,0.0173
+univariable,LDL_C,none,0,Inverse variance weighted,0.923,0.843,1.011,0.085
+univariable,LDL_C,none,0,Weighted median,0.9,0.815,0.994,0.0384
+univariable,LDL_C,12q24,1,Inverse variance weighted,0.909,0.839,0.985,0.0203
+univariable,LDL_C,12q24,1,Weighted median,0.9,0.815,0.994,0.0374
+univariable,LDL_C,APOE,7,Inverse variance weighted,0.935,0.825,1.061,0.298
+univariable,LDL_C,APOE,7,Weighted median,0.824,0.706,0.962,0.0142
+univariable,LDL_C,12q24+APOE,8,Inverse variance weighted,0.91,0.814,1.017,0.0961
+univariable,LDL_C,12q24+APOE,8,Weighted median,0.824,0.706,0.961,0.0136
+univariable,Total_C,none,0,Inverse variance weighted,0.947,0.859,1.043,0.268
+univariable,Total_C,none,0,Weighted median,0.892,0.79,1.007,0.0644
+univariable,Total_C,12q24,1,Inverse variance weighted,0.929,0.85,1.014,0.0998
+univariable,Total_C,12q24,1,Weighted median,0.891,0.789,1.006,0.0635
+univariable,Total_C,APOE,7,Inverse variance weighted,0.976,0.866,1.1,0.691
+univariable,Total_C,APOE,7,Weighted median,0.946,0.82,1.093,0.452
+univariable,Total_C,12q24+APOE,8,Inverse variance weighted,0.95,0.852,1.058,0.35
+univariable,Total_C,12q24+APOE,8,Weighted median,0.943,0.817,1.088,0.419
+four-exposure MVMR,BMI,none,0,MVMR-IVW,1.793,1.484,2.166,1.42e-09
+four-exposure MVMR,HDL_C,none,0,MVMR-IVW,1.056,0.932,1.197,0.395
+four-exposure MVMR,LDL_C,none,0,MVMR-IVW,0.827,0.683,1.001,0.0515
+four-exposure MVMR,Total_TG,none,0,MVMR-IVW,1.075,0.937,1.232,0.301
+four-exposure MVMR,BMI,12q24,1,MVMR-IVW,1.74,1.459,2.075,6.86e-10
+four-exposure MVMR,HDL_C,12q24,1,MVMR-IVW,1.067,0.949,1.198,0.277
+four-exposure MVMR,LDL_C,12q24,1,MVMR-IVW,0.864,0.723,1.034,0.11
+four-exposure MVMR,Total_TG,12q24,1,MVMR-IVW,1.067,0.94,1.212,0.315
+four-exposure MVMR,BMI,APOE,1,MVMR-IVW,1.785,1.477,2.156,1.95e-09
+four-exposure MVMR,HDL_C,APOE,1,MVMR-IVW,1.062,0.937,1.204,0.348
+four-exposure MVMR,LDL_C,APOE,1,MVMR-IVW,0.808,0.664,0.983,0.0333
+four-exposure MVMR,Total_TG,APOE,1,MVMR-IVW,1.084,0.945,1.244,0.248
+four-exposure MVMR,BMI,12q24+APOE,2,MVMR-IVW,1.734,1.453,2.067,9.37e-10
+four-exposure MVMR,HDL_C,12q24+APOE,2,MVMR-IVW,1.072,0.954,1.205,0.242
+four-exposure MVMR,LDL_C,12q24+APOE,2,MVMR-IVW,0.846,0.705,1.017,0.0746
+four-exposure MVMR,Total_TG,12q24+APOE,2,MVMR-IVW,1.076,0.947,1.223,0.261

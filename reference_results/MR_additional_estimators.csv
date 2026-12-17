@@ -1,0 +1,43 @@
+"exposure","method","nsnp","OR","lo","hi","P"
+"HDL_C","Inverse variance weighted",168,1.023,0.944,1.109,0.58
+"HDL_C","Inverse variance weighted (fixed effects)",168,1.023,0.962,1.088,0.47
+"HDL_C","MR Egger",168,0.996,0.881,1.126,0.951
+"HDL_C","Weighted median",168,1.011,0.902,1.133,0.854
+"HDL_C","Weighted mode",168,1.008,0.306,3.322,0.989
+"HDL_C","Simple mode",168,0.947,0.716,1.252,0.702
+"HDL_C","Robust adjusted profile score (RAPS)",168,1.007,0.932,1.088,0.862
+"Total_TG","Inverse variance weighted",153,0.989,0.909,1.077,0.804
+"Total_TG","Inverse variance weighted (fixed effects)",153,0.989,0.931,1.052,0.731
+"Total_TG","MR Egger",153,0.897,0.793,1.015,0.0873
+"Total_TG","Weighted median",153,0.901,0.811,1.001,0.0515
+"Total_TG","Weighted mode",153,0.906,0.432,1.903,0.795
+"Total_TG","Simple mode",153,0.979,0.795,1.206,0.845
+"Total_TG","Robust adjusted profile score (RAPS)",153,0.975,0.901,1.056,0.532
+"BMI","Inverse variance weighted",77,1.662,1.442,1.915,2.23e-12
+"BMI","Inverse variance weighted (fixed effects)",77,1.662,1.466,1.884,2.09e-15
+"BMI","MR Egger",77,2.01,1.334,3.026,0.0013
+"BMI","Weighted median",77,1.561,1.279,1.904,1.13e-05
+"BMI","Weighted mode",77,1.375,0.769,2.46,0.287
+"BMI","Simple mode",77,1.362,0.853,2.176,0.2
+"BMI","Robust adjusted profile score (RAPS)",77,1.662,1.43,1.932,3.69e-11
+"ApoB","Inverse variance weighted",112,0.927,0.845,1.017,0.109
+"ApoB","Inverse variance weighted (fixed effects)",112,0.927,0.869,0.989,0.0213
+"ApoB","MR Egger",112,0.895,0.784,1.021,0.102
+"ApoB","Weighted median",112,0.892,0.797,0.997,0.0441
+"ApoB","Weighted mode",112,0.866,0.183,4.094,0.856
+"ApoB","Simple mode",112,1.202,0.695,2.078,0.512
+"ApoB","Robust adjusted profile score (RAPS)",112,0.91,0.837,0.99,0.0281
+"LDL_C","Inverse variance weighted",102,0.923,0.843,1.011,0.085
+"LDL_C","Inverse variance weighted (fixed effects)",102,0.923,0.866,0.984,0.0146
+"LDL_C","MR Egger",102,0.905,0.799,1.024,0.118
+"LDL_C","Weighted median",102,0.9,0.815,0.995,0.0395
+"LDL_C","Weighted mode",102,0.884,0.178,4.384,0.88
+"LDL_C","Simple mode",102,1.192,0.842,1.688,0.324
+"LDL_C","Robust adjusted profile score (RAPS)",102,0.907,0.837,0.983,0.0174
+"Total_C","Inverse variance weighted",117,0.947,0.859,1.043,0.268
+"Total_C","Inverse variance weighted (fixed effects)",117,0.947,0.885,1.013,0.112
+"Total_C","MR Egger",117,0.887,0.768,1.024,0.105
+"Total_C","Weighted median",117,0.892,0.79,1.007,0.064
+"Total_C","Weighted mode",117,0.882,0.214,3.635,0.862
+"Total_C","Simple mode",117,1.083,0.817,1.435,0.581
+"Total_C","Robust adjusted profile score (RAPS)",117,0.92,0.843,1.003,0.0596

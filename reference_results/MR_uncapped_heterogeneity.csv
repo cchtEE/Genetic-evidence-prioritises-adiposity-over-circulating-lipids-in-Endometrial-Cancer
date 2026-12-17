@@ -1,0 +1,13 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+MA0o9z,xrD2Vw,Endometrial Cancer (UCEC),HDL_C,MR Egger,283.5751845896655,166,3.512252934699634e-8
+MA0o9z,xrD2Vw,Endometrial Cancer (UCEC),HDL_C,Inverse variance weighted,284.1142184957825,167,4.1294596492492534e-8
+zoAJjp,xrD2Vw,Endometrial Cancer (UCEC),Total_TG,MR Egger,283.16329961255235,151,4.1995409325004216e-10
+zoAJjp,xrD2Vw,Endometrial Cancer (UCEC),Total_TG,Inverse variance weighted,291.4861100336482,152,7.706439369086045e-11
+ieu-a-2,xrD2Vw,Endometrial Cancer (UCEC),BMI,MR Egger,95.94608951386881,75,0.05196355589109021
+ieu-a-2,xrD2Vw,Endometrial Cancer (UCEC),BMI,Inverse variance weighted,97.15012679568368,76,0.05144313425427075
+zAuI4j,xrD2Vw,Endometrial Cancer (UCEC),ApoB,MR Egger,228.04873533239683,110,2.930723071604649e-10
+zAuI4j,xrD2Vw,Endometrial Cancer (UCEC),ApoB,Inverse variance weighted,229.1795880447246,111,3.1581409741321864e-10
+hVMKn6,xrD2Vw,Endometrial Cancer (UCEC),LDL_C,MR Egger,202.73211574579653,100,5.775067016256741e-9
+hVMKn6,xrD2Vw,Endometrial Cancer (UCEC),LDL_C,Inverse variance weighted,203.16925861033687,101,7.423600682602848e-9
+NK2Eoq,xrD2Vw,Endometrial Cancer (UCEC),Total_C,MR Egger,236.9053600179817,115,1.8137359783885693e-10
+NK2Eoq,xrD2Vw,Endometrial Cancer (UCEC),Total_C,Inverse variance weighted,239.8787220755238,116,1.197408269503344e-10
