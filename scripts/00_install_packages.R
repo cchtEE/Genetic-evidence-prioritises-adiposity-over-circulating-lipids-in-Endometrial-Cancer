@@ -1,0 +1,10 @@
+# Run once. Installs the R packages used by the replication scripts (about 10-15 minutes).
+options(repos = c(CRAN = "https://cloud.r-project.org"))
+need <- c("remotes", "data.table", "dplyr", "readr", "ggplot2", "MendelianRandomization", "robustbase", "mr.raps", "ieugwasr")
+for (p in need) if (!requireNamespace(p, quietly = TRUE)) install.packages(p)
+if (!requireNamespace("mr.raps", quietly = TRUE)) remotes::install_github("qingyuanzhao/mr.raps")
+if (!requireNamespace("TwoSampleMR", quietly = TRUE)) remotes::install_github("MRCIEU/TwoSampleMR")
+if (!requireNamespace("MVMR", quietly = TRUE)) remotes::install_github("WSpiller/MVMR")
+if (!requireNamespace("MRPRESSO", quietly = TRUE)) remotes::install_github("rondolab/MR-PRESSO")
+for (p in c("TwoSampleMR", "MVMR", "MRPRESSO", "MendelianRandomization", "mr.raps", "ieugwasr", "data.table", "dplyr", "readr"))
+  cat(sprintf("%-24s %s\n", p, if (requireNamespace(p, quietly = TRUE)) paste("OK", as.character(packageVersion(p))) else "MISSING"))
